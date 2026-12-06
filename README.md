@@ -3,7 +3,7 @@
 
 Drop a ⭐ to support and stay up to date!
 
-- Consider [donating!](https://ko-fi.com/mikebloc)
+- Consider [donating!](https://ko-fi.com/cutzuu)
 - Download [here!](https://modrinth.com/plugin/bombasticprojectiles)
 
 ## Contributing? Check [here.](https://github.com/mikebloc/.github/blob/main/documentation/contributing.md)
